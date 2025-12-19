@@ -1,0 +1,15 @@
+Name: _INIYA.C___________________
+Roll No: ____24CC022_____________
+Date: ______19.12.2025_____________
+
+Section A - MCQ Answers:
+Q1: _b__ Q2: __b_ Q3: __c_ Q4: _b__ Q5: _b__
+Q6: __b_ Q7: _c__ Q8: __b_ Q9: _b__ Q10: __b_
+
+Section A - Short Answers:
+Q11: req.query gets data from URL query strings, req.params gets data from route parameters, and req.body gets data sent in the request body.
+Q12: It protects user passwords by storing irreversible hashed values instead of plain text.
+Q13: Rate limiting restricts the number of requests to prevent abuse and attacks like DDoS or brute force.
+Q14: It allows handling asynchronous database calls in a synchronous-like, readable manner.
+Q15: findOne() returns a single document, while find() returns an array of documents.
+
